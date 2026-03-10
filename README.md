@@ -1,1 +1,0 @@
-# AndroidApp_privacy-policy
